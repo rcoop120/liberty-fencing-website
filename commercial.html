@@ -1311,6 +1311,7 @@
             <a href="/#services">Residential</a>
             <a href="/commercial.html">Commercial</a>
             <a href="/liberty-lights.html">Liberty Lights</a>
+            <a href="/warranty.html">Warranty</a>
             <a href="/cape-girardeau-fence-installation.html">Cape Girardeau</a>
             <a href="/jackson-fence-installation.html">Jackson</a>
             <a href="/sikeston-fence-installation.html">Sikeston</a>
@@ -1392,5 +1393,39 @@
         });
     });
 </script>
+    <style>
+        @media (max-width: 768px) {
+            .mobile-action-bar {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1.2fr;
+                gap: 8px;
+                position: fixed;
+                left: 0; right: 0; bottom: 0;
+                z-index: 4000;
+                background: #090f1c;
+                padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+            }
+            .mobile-action-bar a {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                text-decoration: none;
+                font-weight: 700;
+                font-size: 0.78rem;
+                min-height: 44px;
+                border-radius: 0;
+                color: #090f1c;
+                background: #C9A84C;
+            }
+            .mobile-action-bar .bar-call { background: #F8F4EC; }
+            body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+        }
+    </style>
+    <nav class="mobile-action-bar" aria-label="Quick actions">
+        <a class="bar-call" href="tel:+15732220021">Call</a>
+        <a class="bar-text" href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A">Text a Photo</a>
+        <a class="bar-design" href="fence-designer.html">Design My Fence</a>
+    </nav>
 </body>
 </html>

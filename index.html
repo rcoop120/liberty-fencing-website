@@ -183,10 +183,10 @@
         },
         {
           "@type": "Question",
-          "name": "What's your warranty?",
+          "name": "Do you offer a warranty?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Workmanship warranty. If our crew's installation fails, we come back and fix it. Period. Materials carry their own manufacturer warranties (varies by material). We tell you exactly what's covered — no fine print."
+            "text": "Yes. Every new fence is backed by a 3-Year Built-Right Workmanship Warranty. If something fails because of how we built it, we come back and make it right, at no charge. Full terms: https://liberty-fencing.com/warranty.html"
           }
         },
         {
@@ -268,27 +268,66 @@
     <header class="hero">
         <div class="hero-content">
             <p class="hero-eyebrow">Farmington, Missouri · Licensed & Insured</p>
-            <h1 class="hero-title">See your price before we ever knock on your door in Farmington, MO and Southeast Missouri.</h1>
-            <p class="hero-subtitle">Draw your fence line on a satellite map of your property. We measure the footage. You see the price. Serving Farmington and Southeast Missouri. No phone call required to start.</p>
+            <h1 class="hero-title">See your fence price before we knock. Farmington &amp; SEMO.</h1>
+            <p class="hero-subtitle">Draw it on a satellite map, or text a photo of the yard.</p>
             <div class="hero-cta">
                 <a href="./fence-designer.html" class="btn btn-primary btn-large">
                     <span class="map-icon">🗺️</span> Design My Fence
                 </a>
-                <a href="tel:573-222-0021" class="btn btn-secondary btn-large">
-                    <span class="phone-icon">📞</span> 573-222-0021
+                <a href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A" class="btn btn-secondary btn-large">
+                    Text Us a Photo
+                </a>
+                <a href="tel:+15732220021" class="btn btn-secondary btn-large">
+                    <span class="phone-icon">📞</span> (573) 222-0021
                 </a>
             </div>
+            <p class="hero-promise">Text a photo, get a firm price within one business day.</p>
+            <form id="quick-quote" class="quick-quote">
+                <h2>Quick quote</h2>
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="qq-name">Name</label>
+                        <input id="qq-name" name="name" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="qq-phone">Phone</label>
+                        <input id="qq-phone" name="phone" type="tel" autocomplete="tel" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="qq-need">What do you need?</label>
+                        <select id="qq-need" name="need" required>
+                            <option value="">Choose one</option>
+                            <option>Wood privacy</option>
+                            <option>Vinyl</option>
+                            <option>Aluminum</option>
+                            <option>Chain-link</option>
+                            <option>Farm &amp; Ranch</option>
+                            <option>Commercial</option>
+                            <option>Repair</option>
+                            <option>Liberty Lights</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="qq-town">Town (optional)</label>
+                        <input id="qq-town" name="town" type="text" autocomplete="address-level2">
+                    </div>
+                </div>
+                <button class="btn btn-primary" type="submit">Send my quote request</button>
+                <p id="qq-status" class="quote-status" role="status"></p>
+            </form>
             <p class="hero-rating"><a href="#reviews">⭐ 5.0 on Google (47 reviews)</a></p>
-            <p class="hero-mini-trust">No pressure. No spam. We publish our prices because you deserve to know the number before we pick up the phone.</p>
             <div class="hero-testimonial">
                 <div class="stars">★★★★★</div>
-                "Liberty Fencing installed our chain-link fence and it looks fantastic. They came back to wipe down the fence when they were done — that's the kind of detail that makes the difference."
-                <div class="author">— Verified Google Review, Farmington MO</div>
+                "We had a 4' black aluminum fence installed in our yard and on our concrete patio. Ryan was punctual, knowledgeable, and so easy to work with... even came back to wipe down the fence when they were done."
+                <div class="author">— Haley, Facebook recommendation</div>
             </div>
             <div class="hero-badges">
-                <span class="badge">✓ Licensed & Insured</span>
-                <span class="badge">✓ Local Business</span>
-                <span class="badge">✓ Quality Guaranteed</span>
+                <span class="badge">✓ Insured: $1M liability</span>
+                <a class="badge" href="warranty.html">✓ 3-Year Built-Right Warranty</a>
+                <span class="badge">✓ Steel posts, no-dig installs</span>
+                <span class="badge">✓ Owner on every install</span>
             </div>
         </div>
     </header>
@@ -302,8 +341,8 @@
             <div class="process-grid">
                 <div class="process-step">
                     <div class="process-number">1</div>
-                    <h3>Call back in one business day</h3>
-                    <p>You call or submit a design. Ian comes out for the free estimate and gets you on the schedule with Ryan or Scott — usually the same day, always within 24 hours. No call center, no script.</p>
+                    <h3>Back within one business day</h3>
+                    <p>Call, text, or send a design. We get back to you within one business day, and Ian comes out for a free on-site estimate.</p>
                 </div>
                 <div class="process-step">
                     <div class="process-number">2</div>
@@ -905,9 +944,9 @@
                         </div>
                     </details>
                     <details class="faq-item">
-                        <summary>What's your warranty?</summary>
+                        <summary>Do you offer a warranty?</summary>
                         <div class="faq-answer">
-                            <p>Workmanship warranty. If our crew's installation fails, we come back and fix it. Period. Materials carry their own manufacturer warranties (varies by material). We tell you exactly what's covered — no fine print.</p>
+                            <p>Yes. Every new fence is backed by a 3-Year Built-Right Workmanship Warranty. If something fails because of how we built it, we come back and make it right, at no charge. <a href="warranty.html">Read the full warranty</a>.</p>
                         </div>
                     </details>
                     <details class="faq-item">
@@ -967,6 +1006,7 @@
                     <li><a href="commercial.html#farms">Farm &amp; Ranch</a></li>
                     <li><a href="commercial.html">Commercial Security</a></li>
                     <li><a href="liberty-lights.html">Liberty Lights</a></li>
+                    <li><a href="warranty.html">3-Year Warranty</a></li>
                 </ul>
             </div>
             <div class="footer-column">
@@ -1004,6 +1044,55 @@
         </div>
     </footer>
 
+    <script>
+    (function () {
+      var form = document.getElementById('quick-quote');
+      if (!form) return;
+      var WEBHOOK = 'https://script.google.com/macros/s/AKfycbyZq7_Bf4UFkBo9DHq6-gvr85N7Z-cX_fAT9KJujDpM8Rl6Ir9KfoQx_543Fyx9-vo/exec';
+      var status = document.getElementById('qq-status');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('qq-name').value.trim();
+        var phone = document.getElementById('qq-phone').value.trim();
+        var need = document.getElementById('qq-need').value;
+        var town = document.getElementById('qq-town').value.trim();
+        var btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        status.className = 'quote-status';
+        status.textContent = 'Sending…';
+        var payload = {
+          name: name,
+          phone: phone,
+          email: '',
+          source: 'homepage_quote',
+          urgency: 'standard',
+          service_requested: need,
+          description: 'Homepage quick quote. Need: ' + need + '. Town: ' + (town || 'not given') + '.',
+          estimated_value: ''
+        };
+        fetch(WEBHOOK, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain' },
+          body: JSON.stringify(payload)
+        }).then(function () {
+          status.className = 'quote-status ok';
+          status.textContent = 'Got it, ' + name.split(' ')[0] + '. We will get back to you within one business day.';
+          form.reset();
+        }).catch(function () {
+          status.className = 'quote-status err';
+          status.innerHTML = 'That did not send. Call or text <a href="tel:+15732220021">(573) 222-0021</a>, or <a href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A">text a photo</a>.';
+        }).finally(function () {
+          btn.disabled = false;
+        });
+      });
+    })();
+    </script>
     <script src="script.js"></script>
+    <nav class="mobile-action-bar" aria-label="Quick actions">
+        <a class="bar-call" href="tel:+15732220021">Call</a>
+        <a class="bar-text" href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A">Text a Photo</a>
+        <a class="bar-design" href="fence-designer.html">Design My Fence</a>
+    </nav>
 </body>
 </html>

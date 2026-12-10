@@ -718,7 +718,9 @@
     @media (max-width: 640px) {
       :root { --panel-w: 0px; }
 
-      #map { left: 0; }
+      #map { left: 0; bottom: calc(64px + env(safe-area-inset-bottom)); }
+
+      #mobile-toggle { bottom: calc(80px + env(safe-area-inset-bottom)); }
 
       #search-bar {
         top: 8px;
@@ -730,6 +732,7 @@
 
       #panel {
         top: auto;
+        bottom: calc(64px + env(safe-area-inset-bottom));
         left: 0; right: 0;
         width: 100%;
         height: auto;
@@ -1013,6 +1016,7 @@
   <footer class="designer-footer">
     <a href="https://www.google.com/maps/search/?api=1&amp;query=5943+Busiek+Rd,+Farmington,+MO+63640">5943 Busiek Rd, Farmington, MO 63640</a><br>
     <a href="tel:+15732220021">(573) 222-0021</a><br>
+    <a href="warranty.html">3-Year Warranty</a><br>
     <a href="https://www.facebook.com/LibertyFencing.SEMO/" target="_blank" rel="noopener noreferrer">Facebook</a>
     · <a href="https://www.instagram.com/liberty_fencing/" target="_blank" rel="noopener noreferrer">Instagram</a>
   </footer>
@@ -2104,5 +2108,10 @@ window.initMap = function () {
         }
     });
     </script>
+    <nav class="mobile-action-bar" aria-label="Quick actions">
+        <a class="bar-call" href="tel:+15732220021">Call</a>
+        <a class="bar-text" href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A">Text a Photo</a>
+        <a class="bar-design" href="fence-designer.html">Design My Fence</a>
+    </nav>
 </body>
 </html>
