@@ -27,6 +27,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon-32.png" type="image/png">
+    <link rel="apple-touch-icon" href="/favicon-180.png">
+    
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Design Your Fence and See Instant Price | Liberty Fencing | Farmington, MO and Southeast Missouri</title>
@@ -38,8 +42,8 @@
   <meta property="og:title" content="Design Your Fence and See Instant Price | Liberty Fencing | Farmington, MO and Southeast Missouri">
   <meta property="og:description" content="Draw your fence line on a satellite map and see your instant price in Farmington, MO and Southeast Missouri.">
   <meta property="og:image" content="https://liberty-fencing.com/images/fence-1.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=1789334203">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=1789341001">
   <style>
     :root {
       --primary: #1a1a1a;
@@ -930,10 +934,10 @@
 
             <!-- Inline trust pills (subtle, horizontal) -->
             <div class="designer-pills">
-                <span class="designer-pill">📍 Satellite map</span>
-                <span class="designer-pill">💵 Instant pricing</span>
-                <span class="designer-pill">📋 24-hr quote</span>
-                <span class="designer-pill">⚡ 2–4 day install</span>
+                <span class="designer-pill">Satellite map</span>
+                <span class="designer-pill">Instant pricing</span>
+                <span class="designer-pill">24-hr quote</span>
+                <span class="designer-pill"> 2–4 day install</span>
             </div>
         </div>
     </section>
@@ -966,14 +970,11 @@
     <div>
       <div class="section-label">Mode</div>
       <div id="mode-toolbar">
-        <button class="mode-btn active" data-mode="draw">
-          <span class="mode-icon">✏️</span>Draw Fence
+        <button class="mode-btn active" data-mode="draw">Draw Fence
         </button>
-        <button class="mode-btn" data-mode="gate">
-          <span class="mode-icon">🚪</span>Add Gate
+        <button class="mode-btn" data-mode="gate">Add Gate
         </button>
-        <button class="mode-btn" data-mode="select">
-          <span class="mode-icon">🗑️</span>Delete
+        <button class="mode-btn" data-mode="select">Delete
         </button>
       </div>
     </div>
@@ -1010,7 +1011,7 @@
   <!-- Actions -->
   <div id="panel-actions">
     <button class="action-btn" id="quote-btn">Get My Free Estimate →</button>
-    <button class="action-btn" id="share-btn">📋 Copy Share Link</button>
+    <button class="action-btn" id="share-btn">Copy Share Link</button>
     <button class="action-btn" id="clear-btn">Clear All</button>
   </div>
   <footer class="designer-footer">
@@ -1033,23 +1034,19 @@
 <div id="tutorial-overlay" class="hidden">
   <div id="tutorial-box">
     <div class="tut-step active">
-      <div class="tut-icon">🔍</div>
-      <h3>Search Your Address</h3>
+            <h3>Search Your Address</h3>
       <p>Type your property address in the search bar to navigate to your home on the map.</p>
     </div>
     <div class="tut-step">
-      <div class="tut-icon">🪵</div>
-      <h3>Choose Your Fence Type</h3>
+            <h3>Choose Your Fence Type</h3>
       <p>Pick a fence material and style from the panel. You'll need to choose one before you can start drawing.</p>
     </div>
     <div class="tut-step">
-      <div class="tut-icon">✏️</div>
-      <h3>Draw Your Fence</h3>
+            <h3>Draw Your Fence</h3>
       <p>Tap the map to place fence points along your property line. Tap <strong>Finish Segment</strong> when done with each section.</p>
     </div>
     <div class="tut-step">
-      <div class="tut-icon">💰</div>
-      <h3>Get Your Estimate</h3>
+            <h3>Get Your Estimate</h3>
       <p>We think pricing should be the easiest part of building a fence — that's why your estimate updates instantly, right here, before you ever pick up the phone. Tap <strong>Get My Free Estimate</strong> to connect with us!</p>
     </div>
     <div id="tutorial-dots">
@@ -1624,8 +1621,8 @@ function renderGateTypeBtns() {
     const btn = document.createElement('button');
     btn.className = 'gate-type-btn' + (key === state.gateType ? ' active' : '');
     btn.dataset.gate = key;
-    const icon = /double|drive/i.test(cfg.label) ? '🏗️' : '🚪';
-    btn.innerHTML = `<span class="gate-icon">${icon}</span>${cfg.label}<br><small>$${cfg.price.toLocaleString()}</small>`;
+    const icon = '';
+    btn.innerHTML = `${cfg.label}<br><small>$${cfg.price.toLocaleString()}</small>`;
     btn.addEventListener('click', () => {
       state.gateType = key;
       document.querySelectorAll('.gate-type-btn').forEach(b => b.classList.remove('active'));
@@ -2066,9 +2063,9 @@ window.initMap = function () {
     const success = document.createElement('div');
     success.className = 'success-box';
     success.innerHTML = submitFailed
-      ? `<div class="success-icon">⚠️</div><h3>Couldn't send your design</h3>
+      ? `<h3>Couldn't send your design</h3>
          <p>Looks like a connection issue on our end, ${name.split(' ')[0]}. Please call us directly so we don't lose your info: <a href="tel:${CONFIG.businessPhone}">${CONFIG.businessPhone}</a>.</p>`
-      : `<div class="success-icon">✅</div><h3>We've got your design!</h3>
+      : `<div class="success-icon"></div><h3>We've got your design!</h3>
          <p>Thanks, ${name.split(' ')[0]}! We'll reach out to ${phone} shortly to schedule your free on-site estimate.<br><br>
          Questions? Call us at <a href="tel:${CONFIG.businessPhone}">${CONFIG.businessPhone}</a>.</p>`;
     document.querySelector('.modal-box').appendChild(success);
