@@ -65,8 +65,9 @@ body {
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: 2rem;
+    gap: 1.15rem;
     align-items: center;
+    font-size: 0.95rem;
 }
 
 .nav-menu a {
@@ -145,11 +146,36 @@ body {
     margin-bottom: 2rem;
 }
 
+.hero-rating {
+    margin: -0.75rem 0 1.75rem;
+}
+
+.hero-rating a {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+}
+
+.hero-rating a:hover {
+    color: var(--accent-dark);
+}
+
 .hero-badges {
     display: flex;
     gap: 1.5rem;
     justify-content: center;
     flex-wrap: wrap;
+}
+
+.area-item a {
+    color: inherit;
+    font-weight: 600;
+    text-underline-offset: 2px;
+}
+
+.area-item a:hover {
+    color: var(--accent-dark);
 }
 
 .badge {
@@ -458,7 +484,12 @@ body {
 
 .footer-columns {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.footer-nap {
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
 }
 
 .footer-column {
@@ -1760,7 +1791,7 @@ select:focus-visible {
 
 .designer-hero {
     background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-    padding: 48px 24px 32px;
+    padding: 48px 24px 32px 324px;
     text-align: center;
 }
 
