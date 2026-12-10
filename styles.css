@@ -65,8 +65,9 @@ body {
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: 2rem;
+    gap: 1.15rem;
     align-items: center;
+    font-size: 0.95rem;
 }
 
 .nav-menu a {
@@ -107,12 +108,12 @@ body {
 
 /* Hero Section */
 .hero {
-    min-height: 100vh;
+    min-height: auto;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
     background: linear-gradient(135deg, var(--bg) 0%, var(--bg-alt) 100%);
-    padding: 8rem 2rem 4rem;
+    padding: 6.5rem 2rem 3rem;
     text-align: center;
 }
 
@@ -145,11 +146,126 @@ body {
     margin-bottom: 2rem;
 }
 
+.hero-rating {
+    margin: -0.75rem 0 1.75rem;
+}
+
+.hero-rating a {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+}
+
+.hero-rating a:hover {
+    color: var(--accent-dark);
+}
+
 .hero-badges {
     display: flex;
-    gap: 1.5rem;
+    gap: 1rem 1.5rem;
     justify-content: center;
     flex-wrap: wrap;
+}
+
+.hero-badges a.badge {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.hero-promise {
+    font-weight: 700;
+    margin: -1rem 0 1.25rem;
+}
+
+.quick-quote {
+    max-width: 680px;
+    margin: 0 auto 1.5rem;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.25rem 1rem;
+    text-align: left;
+    box-shadow: var(--shadow);
+}
+
+.quick-quote h2 {
+    font-size: 1.15rem;
+    text-align: center;
+    margin-bottom: 0.85rem;
+}
+
+.quick-quote .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.quick-quote label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.quick-quote input,
+.quick-quote select {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font: inherit;
+    background: #fff;
+}
+
+.quick-quote .form-field {
+    margin-bottom: 0.75rem;
+}
+
+.quick-quote .btn {
+    width: 100%;
+    justify-content: center;
+}
+
+.quote-status {
+    margin-top: 0.75rem;
+    font-weight: 600;
+}
+
+.quote-status.ok { color: #1b7a3a; }
+.quote-status.err { color: #9b2c2c; }
+
+.warranty-copy {
+    max-width: 800px;
+}
+
+.warranty-copy h2 {
+    margin: 1.75rem 0 0.75rem;
+    font-size: 1.45rem;
+}
+
+.warranty-copy ul {
+    padding-left: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.warranty-copy li {
+    margin-bottom: 0.45rem;
+}
+
+.mobile-action-bar {
+    display: none;
+}
+
+.area-item a {
+    color: inherit;
+    font-weight: 600;
+    text-underline-offset: 2px;
+}
+
+.area-item a:hover {
+    color: var(--accent-dark);
 }
 
 .badge {
@@ -458,7 +574,12 @@ body {
 
 .footer-columns {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.footer-nap {
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
 }
 
 .footer-column {
@@ -540,6 +661,73 @@ body {
     
     .hero-cta {
         flex-direction: column;
+    }
+
+    .hero {
+        padding: 5.25rem 1rem 1.25rem;
+    }
+
+    .hero-subtitle {
+        margin-bottom: 1rem;
+    }
+
+    .hero-cta {
+        margin-bottom: 0.75rem;
+    }
+
+    .hero-cta .btn-large {
+        padding: 0.7rem 1rem;
+        font-size: 1rem;
+    }
+
+    .hero-promise {
+        margin: 0 0 0.75rem;
+    }
+
+    .quick-quote .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .mobile-action-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1.2fr;
+        gap: 8px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 4000;
+        background: #1a1a1a;
+        padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+        box-shadow: 0 -4px 16px rgba(0,0,0,0.25);
+    }
+
+    .mobile-action-bar a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.78rem;
+        line-height: 1.2;
+        padding: 10px 4px;
+        border-radius: 8px;
+        color: #1a1a1a;
+        background: #f4a818;
+        min-height: 44px;
+    }
+
+    .mobile-action-bar .bar-call {
+        background: #fff;
+    }
+
+    body {
+        padding-bottom: calc(64px + env(safe-area-inset-bottom));
+    }
+
+    #map {
+        bottom: calc(64px + env(safe-area-inset-bottom));
     }
     
     .services-grid {
@@ -1760,7 +1948,7 @@ select:focus-visible {
 
 .designer-hero {
     background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-    padding: 48px 24px 32px;
+    padding: 48px 24px 32px 324px;
     text-align: center;
 }
 
