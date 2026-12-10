@@ -24,6 +24,7 @@
     --radius-lg: 14px;
     /* Swap this file to change the homepage hero. */
     --hero-image: url("images/hero.jpg");
+    --hero-focal: 22% 64%;
 }
 
 * {
@@ -174,8 +175,14 @@ body.home .hero {
     justify-content: flex-start;
     text-align: left;
     background:
-        linear-gradient(90deg, rgba(16, 14, 12, 0.78) 0%, rgba(16, 14, 12, 0.55) 42%, rgba(16, 14, 12, 0.22) 100%),
-        var(--hero-image) center 42% / cover no-repeat;
+        linear-gradient(100deg, rgba(10, 8, 6, 0.9) 0%, rgba(10, 8, 6, 0.74) 28%, rgba(10, 8, 6, 0.42) 52%, rgba(10, 8, 6, 0.1) 78%, rgba(10, 8, 6, 0.02) 100%),
+        url("images/hero.jpg") var(--hero-focal) / cover no-repeat;
+    background:
+        linear-gradient(100deg, rgba(10, 8, 6, 0.9) 0%, rgba(10, 8, 6, 0.74) 28%, rgba(10, 8, 6, 0.42) 52%, rgba(10, 8, 6, 0.1) 78%, rgba(10, 8, 6, 0.02) 100%),
+        image-set(
+            url("images/hero.webp") type("image/webp"),
+            url("images/hero.jpg") type("image/jpeg")
+        ) var(--hero-focal) / cover no-repeat;
     padding: 7.5rem 0 4.5rem;
     color: #fff;
 }
@@ -191,6 +198,13 @@ body.home .hero-title {
     font-size: var(--text-2xl);
     color: #fff;
     line-height: 1.05;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65), 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+body.home .hero-subtitle,
+body.home .trust-row a,
+body.home .trust-row span {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85), 0 2px 10px rgba(0, 0, 0, 0.45);
 }
 
 body.home .hero-subtitle {
@@ -1741,6 +1755,7 @@ select:focus-visible {
 /* ─── PACKAGE CARDS ──────────────────────────────────────────────── */
 .package-card {
     flex: 0 0 320px;
+    overflow: hidden;
     background: white;
     border: 1px solid #e9ecef;
     border-radius: var(--radius-lg);
@@ -2254,7 +2269,11 @@ body.home .hero .btn-secondary:hover {
     gap: 0.85rem 1.35rem;
     list-style: none;
     margin: 0;
-    padding: 0;
+    padding: 0.45rem 0.7rem;
+    width: fit-content;
+    max-width: 100%;
+    background: rgba(8, 6, 4, 0.55);
+    border-radius: var(--radius-sm);
 }
 
 .trust-row li a,
@@ -2302,6 +2321,29 @@ body.home .hero .btn-secondary:hover {
 .packages-block h3 {
     font-size: var(--text-lg);
     margin-bottom: 0.35rem;
+}
+
+.package-photo {
+    display: block;
+    width: calc(100% + 48px);
+    height: 148px;
+    margin: -32px -24px 16px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+@media (max-width: 480px) {
+    .package-photo {
+        width: calc(100% + 40px);
+        margin: -24px -20px 16px;
+    }
+}
+
+.gallery-item picture,
+.service-photo-card picture {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .package-icon {
@@ -2406,8 +2448,14 @@ body.home .hero .btn-secondary:hover {
         align-items: flex-end;
         padding: 6.5rem 0 2.25rem;
         background:
-            linear-gradient(180deg, rgba(16,14,12,0.25) 0%, rgba(16,14,12,0.82) 70%),
-            var(--hero-image) center 38% / cover no-repeat;
+            linear-gradient(180deg, rgba(10, 8, 6, 0.18) 0%, rgba(10, 8, 6, 0.28) 42%, rgba(10, 8, 6, 0.78) 78%, rgba(10, 8, 6, 0.88) 100%),
+            url("images/hero.jpg") var(--hero-focal) / cover no-repeat;
+        background:
+            linear-gradient(180deg, rgba(10, 8, 6, 0.18) 0%, rgba(10, 8, 6, 0.28) 42%, rgba(10, 8, 6, 0.78) 78%, rgba(10, 8, 6, 0.88) 100%),
+            image-set(
+                url("images/hero.webp") type("image/webp"),
+                url("images/hero.jpg") type("image/jpeg")
+            ) var(--hero-focal) / cover no-repeat;
     }
 
     body.home .hero-content {
