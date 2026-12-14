@@ -441,7 +441,7 @@
 
     <header class="hero">
         <div class="hero-content">
-            <h1 class="hero-title">See your fence price before we knock. Farmington, MO &amp; SEMO.</h1>
+            <h1 class="hero-title">See Your Price Before We Knock<span class="hero-place">Farmington, Missouri</span></h1>
             <ul class="trust-row">
                 <li><a href="#reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.2 4.7 5.2.6-3.8 3.5 1 5.1L12 15.2 7.4 17.5l1-5.1L4.6 8.9l5.2-.6L12 3.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>5-star rated on Google</a></li>
                 <li><a href="#reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11.2l2.2 2.2 5-5.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>100% recommended on Facebook</a></li>
@@ -456,42 +456,19 @@
         </div>
     </header>
 
-    <section class="quick-quote-section" id="quick-quote-section">
-        <form id="quick-quote" class="quick-quote">
-            <h2>Quick quote</h2>
-            <div class="form-row">
-                <div class="form-field">
-                    <label for="qq-name">Name</label>
-                    <input id="qq-name" name="name" type="text" autocomplete="name" required>
-                </div>
-                <div class="form-field">
-                    <label for="qq-phone">Phone</label>
-                    <input id="qq-phone" name="phone" type="tel" autocomplete="tel" required>
-                </div>
+    <section class="quick-quote-section hero-review-section" id="quick-quote-section" aria-label="Customer review">
+        <figure class="hero-review">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote class="review-text">"I can't say enough! Communication was beyond great! They had the whole crew here, every one of them were nice and respectful. My fence is fantastic, perfect and everything we wanted and needed. They not only showed up on time for the estimate, but they talked us through everything. There was not one bad thing about this whole experience! Thanks Ryan and guys! And for putting up with us watching! My grandson loved it!!"</blockquote>
+            <figcaption class="review-author">
+                <span class="review-name">Tami D.</span>
+                <span class="review-source">Google review</span>
+            </figcaption>
+            <div class="hero-review-cta">
+                <a href="./fence-designer.html" class="btn btn-primary">Build Your Fence &amp; See Your Price</a>
+                <a href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A" class="btn btn-secondary">Text Us a Photo</a>
             </div>
-            <div class="form-row">
-                <div class="form-field">
-                    <label for="qq-need">What do you need?</label>
-                    <select id="qq-need" name="need" required>
-                        <option value="">Choose one</option>
-                        <option>Wood privacy</option>
-                        <option>Vinyl</option>
-                        <option>Aluminum</option>
-                        <option>Chain-link</option>
-                        <option>Farm &amp; Ranch</option>
-                        <option>Commercial</option>
-                        <option>Repair</option>
-                        <option>Liberty Lights</option>
-                    </select>
-                </div>
-                <div class="form-field">
-                    <label for="qq-town">Town (optional)</label>
-                    <input id="qq-town" name="town" type="text" autocomplete="address-level2">
-                </div>
-            </div>
-            <button class="btn btn-primary" type="submit">Send my quote request</button>
-            <p id="qq-status" class="quote-status" role="status"></p>
-        </form>
+        </figure>
     </section>
 
 
@@ -970,50 +947,6 @@
         </div>
     </footer>
 
-    <script>
-    (function () {
-      var form = document.getElementById('quick-quote');
-      if (!form) return;
-      var WEBHOOK = 'https://script.google.com/macros/s/AKfycbyZq7_Bf4UFkBo9DHq6-gvr85N7Z-cX_fAT9KJujDpM8Rl6Ir9KfoQx_543Fyx9-vo/exec';
-      var status = document.getElementById('qq-status');
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var name = document.getElementById('qq-name').value.trim();
-        var phone = document.getElementById('qq-phone').value.trim();
-        var need = document.getElementById('qq-need').value;
-        var town = document.getElementById('qq-town').value.trim();
-        var btn = form.querySelector('button[type="submit"]');
-        btn.disabled = true;
-        status.className = 'quote-status';
-        status.textContent = 'Sending…';
-        var payload = {
-          name: name,
-          phone: phone,
-          email: '',
-          source: 'homepage_quote',
-          urgency: 'standard',
-          service_requested: need,
-          description: 'Homepage quick quote. Need: ' + need + '. Town: ' + (town || 'not given') + '.',
-          estimated_value: ''
-        };
-        fetch(WEBHOOK, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'text/plain' },
-          body: JSON.stringify(payload)
-        }).then(function () {
-          status.className = 'quote-status ok';
-          status.textContent = 'Got it, ' + name.split(' ')[0] + '. We will get back to you within one business day.';
-          form.reset();
-        }).catch(function () {
-          status.className = 'quote-status err';
-          status.innerHTML = 'That did not send. Call or text <a href="tel:+15732220021">(573) 222-0021</a>, or <a href="sms:+15732220021?&amp;body=Hi%20Liberty%20Fencing%2C%20here%27s%20a%20photo%20of%20where%20I%20want%20a%20fence%3A">text a photo</a>.';
-        }).finally(function () {
-          btn.disabled = false;
-        });
-      });
-    })();
-    </script>
     <script src="script.js"></script>
     <nav class="mobile-action-bar" aria-label="Quick actions">
         <a class="bar-call" href="tel:+15732220021">Call</a>
