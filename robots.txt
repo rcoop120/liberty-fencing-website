@@ -1,3 +1,36 @@
+# Search and AI crawlers are welcome on the public site.
+# (Crawlers that follow a named group ignore the * group, so the private paths are repeated.)
+
+User-agent: GPTBot
+Allow: /
+Disallow: /dashboard.html
+Disallow: /_dev/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /dashboard.html
+Disallow: /_dev/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /dashboard.html
+Disallow: /_dev/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /dashboard.html
+Disallow: /_dev/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /dashboard.html
+Disallow: /_dev/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /dashboard.html
+Disallow: /_dev/
+
 User-agent: *
 Allow: /
 Disallow: /dashboard.html

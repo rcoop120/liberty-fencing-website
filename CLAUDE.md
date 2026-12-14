@@ -72,5 +72,5 @@ The `#quote` section on `index.html` links to `https://libertyfencing.mybudgetqu
 - **Company:** Liberty Fencing — Southeast Missouri
 - **Phone:** 573-222-0021
 - **Email:** info@liberty-fencing.com
-- **Hours:** Mon–Fri 7AM–6PM, Sat 8AM–4PM, closed Sunday
+- **Hours:** Mon–Fri 7:00 AM–6:00 PM, Sat 8:00 AM–4:00 PM, closed Sunday
 - **Founded:** 2024 by Ryan Cooper and Scott Parsons
